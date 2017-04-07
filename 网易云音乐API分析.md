@@ -4,7 +4,7 @@
 在所有的交互中，均需要在cookie中添加这对键值`appver=1.5.2;`
 
 >(Update 2014-07-13)
->cookie中添加`appver=2.0.2`
+>cookie中添加`appver=2.0.2```
 >referer设置为`http://music.163.com`
 
 ### 2. 搜索
@@ -128,7 +128,7 @@ __limit__: 返回数量
     "code": 200, 
     "artist": {
         "img1v1Url": "http://p1.music.126.net/6y-UleORITEDbvrOLV0Q8A==/5639395138885805.jpg", 
-        "name": "\u5f20\u60ac", 
+        "name": "\u5f20\u60ac", ``````````````
         "briefDesc": "", 
         "albumSize": 8, 
         "img1v1Id": 0, 
